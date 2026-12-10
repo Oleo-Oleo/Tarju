@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171525">
+  <title>운명 & 타로 바로가기</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; color: #f8f5ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                   "Noto Sans KR", sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, #44305f 0, transparent 35%),
+        radial-gradient(circle at 90% 85%, #704a38 0, transparent 32%),
+        #171525;
+    }
+    main { width: min(100%, 460px); }
+    .eyebrow { text-align: center; color: #c8bddc; font-size: 12px;
+      letter-spacing: .22em; margin-bottom: 12px; }
+    h1 { text-align: center; font-size: clamp(27px, 7vw, 36px);
+      margin: 0 0 10px; letter-spacing: -.05em; }
+    .intro { text-align: center; color: #c9c4d4; margin: 0 0 30px;
+      font-size: 14px; line-height: 1.7; }
+    .links { display: grid; gap: 14px; }
+    a {
+      display: flex; align-items: center; gap: 17px; padding: 19px;
+      border: 1px solid rgba(255,255,255,.14); border-radius: 20px;
+      color: inherit; text-decoration: none; transition: transform .18s, border-color .18s;
+      box-shadow: 0 12px 32px rgba(0,0,0,.18);
+    }
+    a:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.4); }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .tarot { background: linear-gradient(120deg, #342b50, #211e36); }
+    .saju { background: linear-gradient(120deg, #79543e, #493326); }
+    .symbol { width: 58px; height: 58px; flex: 0 0 58px; display: grid;
+      place-items: center; border-radius: 17px; font-size: 29px;
+      background: rgba(255,255,255,.12); }
+    .copy { flex: 1; min-width: 0; }
+    .name { display: block; font-size: 18px; font-weight: 750; margin-bottom: 5px; }
+    .desc { display: block; color: rgba(255,255,255,.75); font-size: 13px; }
+    .arrow { font-size: 23px; opacity: .8; }
+    footer { text-align: center; color: #aaa4b6; font-size: 11px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">A LITTLE GUIDE FROM THE UNIVERSE</div>
+    <h1>운명 & 타로</h1>
+    <p class="intro">원하는 서비스를 선택해 주세요.<br>각 버튼을 누르면 해당 페이지로 이동합니다.</p>
+    <nav class="links" aria-label="서비스 바로가기">
+      <a class="tarot" href="https://oleo-oleo.github.io/Tarot/">
+        <span class="symbol" aria-hidden="true">🌙</span>
+        <span class="copy">
+          <span class="name">MOON TAROT</span>
+          <span class="desc">오늘의 타로 카드 뽑기</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="saju" href="https://oleo-oleo.github.io/Saju/">
+        <span class="symbol" aria-hidden="true">☯</span>
+        <span class="copy">
+          <span class="name">운명서재</span>
+          <span class="desc">나의 사주 알아보기</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+    <footer>재미와 자기 성찰을 위한 참고 콘텐츠입니다.</footer>
+  </main>
+</body>
+</html>
